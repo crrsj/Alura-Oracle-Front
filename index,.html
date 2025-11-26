@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hackathon Alura + Oracle One Next Education</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="./script.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+</head>
+<body class="bg-light">
+
+    <header class="navbar navbar-expand-lg alura-header">
+        <div class="container-fluid">
+            <a class="navbar-brand text-white fw-bold" href="#">
+                <span class="fs-4">oracleonenexteducation</span>
+                <span class="fs-4 fw-normal text-success">.com</span>
+            </a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white-50" href="#">Dashboard</a>
+                    </li>
+                </ul>
+              <div class="d-flex align-items-center">
+                 <img src="data:image/jpeg;base64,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" 
+                    alt="Avatar Nerd" 
+                    width="32" 
+                   height="32" 
+                   class="rounded-circle me-2"> <span class="text-white me-3">Carlos</span>
+              </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        
+        <section class="text-center mb-5">
+            <h1 class="display-5 fw-bold text-dark-gray">
+                🏆 Hackathon Alura + Oracle One Next Education 🚀
+            </h1>
+            <p class="lead text-muted mx-auto" style="max-width: 800px;">
+                Esta é a sua chance de inovar e transformar! No Hackathon, o código é a linguagem da mudança. Conecte-se, crie soluções disruptivas e deixe sua marca no futuro da tecnologia. O poder de construir está em suas mãos.
+            </p>
+            <hr class="my-4">
+        </section>
+
+        <section id="cadastro-form" class="mb-5 p-4 rounded alura-form-bg shadow-sm">
+            <h3 class="text-center mb-4 text-dark-gray fw-bold">Inscreva-se Agora!</h3>
+            
+            <form id="participante-form" class="row g-3">
+                
+                <div class="col-md-6">
+                    <label for="nome" class="form-label">Nome Completo</label>
+                    <input type="text" class="form-control" id="nome" name="nome" required>
+                </div>
+                
+                <div class="col-md-6">
+                    <label for="email" class="form-label">E-mail</label>
+                    <input type="email" class="form-control" id="email" name="emai" required> 
+                </div>
+
+                <div class="col-md-4">
+                    <label for="telefone" class="form-label">Telefone</label>
+                    <input type="tel" class="form-control" id="telefone" name="telefone" placeholder="(DD) 9XXXX-XXXX" required>
+                </div>
+
+                <div class="col-md-4">
+                    <label for="categoria" class="form-label">Categoria de Interesse</label>
+                    <select id="categoria" name="categoria" class="form-select" required>
+                        <option value="">Selecione...</option>
+                        <option value="BACKEND">Backend</option>
+                        <option value="FRONTEND">Frontend</option>
+                        <option value="DATA_SCIENCE">Data Science</option>
+                    </select>
+                </div>
+                
+                <div class="col-md-4">
+                    <label for="certificacao" class="form-label">Possui Certificação Alura/ONE?</label>
+                    <select id="certificacao" name="certificacao" class="form-select" required>
+                        <option value="">Selecione...</option>
+                        <option value="SIM">Sim</option>
+                        <option value="NAO">Não</option>
+                    </select>
+                </div>
+
+                <div class="col-12 text-center mt-4">
+                    <button type="submit" class="btn alura-btn-submit btn-lg px-5">
+                        <i class="bi bi-person-plus-fill me-2"></i> Cadastrar Participante
+                    </button>
+                </div>
+            </form>
+            
+        </section>
+        
+        <section class="row g-4 mt-5">
+            
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100 alura-card alura-card-1">
+                    <div class="card-body text-center">
+                        <h2 class="card-title display-4 fw-bold" id="total-inscritos-count">0</h2>
+                        <p class="card-text fs-5">Participantes Inscritos</p>
+                        <span class="badge bg-success-subtle text-success">Status: INSCRITO</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100 alura-card alura-card-2">
+                    <div class="card-body text-center">
+                      <h2 class="card-title display-4 fw-bold" id="certificados-emitidos-count">0</h2>
+                        <p class="card-text fs-5">Certificados Emitidos</p>
+                        <span class="badge bg-warning-subtle text-warning">Certificação: SIM</span>
+                    </div>
+                </div>
+            </div>
+      <div class="col-md-4">
+       <div class="card shadow-sm h-100 alura-card alura-card-3">
+        <div class="card-body">
+            <h2 class="card-title fs-4 fw-bold text-center mb-4">Divisão por Categoria</h2>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    BACKEND
+                   <span class="badge rounded-pill bg-secondary alura-badge-blue" id="count-backend">0</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    FRONTEND
+                  <span class="badge rounded-pill bg-secondary alura-badge-orange" id="count-frontend">0</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    DATA_SCIENCE
+                   <span class="badge rounded-pill bg-secondary alura-badge-green" id="count-datascience">0</span>
+                </li>
+            </ul>
+          </div>
+       </div>
+   </div>      
+
+      </section>
+        
+        <section class="mt-5">
+            <h3 class="text-dark-gray fw-bold mb-4 text-center">Lista de Participantes Cadastrados</h3>
+            
+            <div class="row g-4" id="participantes-container">
+                </div>
+            
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-dark btn-lg" id="btn-recarregar-lista">Recarregar Lista</button>
+            </div>
+        </section>
+
+    </main>    
+
+    <footer class="bg-white py-3 mt-5 border-top">
+        <div class="container text-center text-muted">
+            <small>&copy; 2025 Hackathon Alura + Oracle One Next Education.</small>
+        </div>
+    </footer>
+     <script src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+</body>
+</html>

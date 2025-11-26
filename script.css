@@ -1,0 +1,139 @@
+/* Paleta de Cores baseada na imagem da Alura */
+:root {
+    --alura-green: #00AA82; /* Cor principal de destaque */
+    --alura-dark: #2F363C;  /* Cor escura para cabeçalho e textos */
+    --alura-bg-light: #F7F7F7; /* Fundo claro */
+    --alura-gray: #6C757D; /* Cinza para textos secundários */
+}
+
+/* ------------------------------------------- */
+/* ESTILOS GERAIS */
+/* ------------------------------------------- */
+
+/* Ajuste no fundo da página */
+body {
+ background-color: var(--alura-bg-light) !important; /* Deve ser a cor clara */
+}
+
+/* Cor do texto para se assemelhar mais ao tema */
+.text-dark-gray {
+    color: var(--alura-dark);
+}
+
+/* ------------------------------------------- */
+/* CABEÇALHO (NAVBAR) */
+/* ------------------------------------------- */
+
+.alura-header {
+    background-color: var(--alura-dark) !important;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.alura-header .navbar-brand {
+    color: white;
+}
+
+.alura-header .nav-link:hover {
+    color: white !important;
+    opacity: 0.8;
+}
+
+/* ------------------------------------------- */
+/* CARDS DE DADOS */
+/* ------------------------------------------- */
+
+.alura-card {
+    border-top: 5px solid;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out;
+    color: var(--alura-dark); /* Cor do texto dentro do card */
+}
+
+.alura-card:hover {
+    transform: translateY(-5px); /* Efeito sutil ao passar o mouse */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Cores de borda para os cards */
+.alura-card-1 { border-top-color: var(--alura-green); } /* Verde */
+.alura-card-2 { border-top-color: #FFA000; } /* Laranja/Amarelo */
+.alura-card-3 { border-top-color: #007BFF; } /* Azul */
+
+/* Estilos para os Badges de Categoria (Contadores) */
+/* Estilos para os Badges de Categoria */
+/* Estilos para os Badges de Categoria - REFORÇADO */
+
+.alura-badge-blue {
+    background-color: #007BFF !important;
+    color: white !important;
+    /* Garante que o texto seja renderizado como bloco */
+    display: inline-block !important; 
+}
+
+.alura-badge-orange {
+    background-color: #FFA000 !important;
+    color: white !important;
+    display: inline-block !important;
+}
+
+.alura-badge-green {
+    background-color: var(--alura-green) !important;
+    color: white !important;
+    display: inline-block !important;
+}
+
+.list-group {
+    /* Remove a borda padrão do Bootstrap na lista inteira */
+    --bs-list-group-border-color: transparent; 
+}
+
+/* ESTA É A REGRA CORRETA E COMPLETA para os itens */
+.list-group-item {
+    border: none;
+    padding-left: 0;
+    padding-right: 0;
+    background-color: transparent;
+    font-weight: 500; 
+    color: var(--alura-dark); /* Garante que o texto seja escuro e visível */
+    padding-top: 8px;
+    padding-bottom: 8px;
+    /* ADICIONA A LINHA TRACEJADA */
+    border-bottom: 1px dashed #EAEAEA !important; 
+}
+
+/* Remove a linha de separação do último item */
+.list-group-item:last-child {
+    border-bottom: none !important;
+}
+
+
+/* ------------------------------------------- */
+/* FORMULÁRIO */
+/* ------------------------------------------- */
+
+.alura-form-bg {
+    background-color: white; /* Fundo branco para destaque */
+    border: 1px solid #EAEAEA;
+}
+
+.alura-btn-submit {
+    background-color: var(--alura-green);
+    border-color: var(--alura-green);
+    color: white;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.alura-btn-submit:hover {
+    background-color: #008f6b; /* Um tom um pouco mais escuro no hover */
+    border-color: #008f6b;
+    color: white;
+}
+
+/* Estilo para que o campo de input tenha uma aparência mais suave */
+.form-control:focus, .form-select:focus {
+    border-color: var(--alura-green);
+    box-shadow: 0 0 0 0.25rem rgba(0, 170, 130, 0.25);
+}
